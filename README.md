@@ -11,7 +11,7 @@ It showcases skills, design choices, and creative implementations for frontend U
 
 Your project is live at:
 
-**[https://vercel.com/rashidkhan1234567s-projects/rashid-dev](https://vercel.com/rashidkhan1234567s-projects/rashid-dev)**
+**[https://anasdevportfolio.vercel.app](https://anasdevportfolio.vercel.app)**
 
 ## How It Works
 
