@@ -47,7 +47,7 @@ export default function ResumePage() {
     })
 
     // Add the image to the PDF
-    doc.addImage(imageRef.current.src, "PNG", 0, 0, imageRef.current.naturalWidth, imageRef.current.naturalHeight)
+    doc.addImage(imageRef.current.src, "JPEG", 0, 0, imageRef.current.naturalWidth, imageRef.current.naturalHeight)
 
     // Save the PDF
     doc.save("Anas-Tahir-CV.pdf")
@@ -101,7 +101,7 @@ export default function ResumePage() {
             >
               <img
                 ref={imageRef}
-                src="/Anas-Tahir-CV.png"
+                src="/Anas-Tahir-CV.jpg"
                 alt="Anas Tahir CV"
                 className="w-full h-auto object-contain"
                 style={{ maxHeight: "800px" }}

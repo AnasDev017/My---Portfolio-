@@ -21,6 +21,13 @@ import {
   SiNpm,
   SiBootstrap,
   SiJquery,
+  SiPostman,
+  SiFramer,
+  SiRedux,
+  SiShadcnui,
+  SiAntdesign,
+  SiMui,
+  SiClerk
 } from "react-icons/si"
 import { TbBrandReactNative } from "react-icons/tb"
 import ScrollReveal from "@/components/scroll-reveal"
@@ -31,7 +38,7 @@ export default function SkillsSection() {
 
   const skillCategories = [
     {
-      title: "💻 Languages I Have Completed",
+      title: "Technologies & Stacks I Work With (MERN Stack Developer)",
       skills: [
         { name: "HTML5", icon: <SiHtml5 className="h-8 w-8 text-[#E34F26]" /> },
         { name: "CSS3", icon: <SiCss3 className="h-8 w-8 text-[#1572B6]" /> },
@@ -41,19 +48,14 @@ export default function SkillsSection() {
         { name: "Bootstrap", icon: <SiBootstrap className="h-8 w-8 text-[#7952B3]" /> },
         { name: "Tailwind CSS", icon: <SiTailwindcss className="h-8 w-8 text-[#06B6D4]" /> },
         { name: "Firebase", icon: <SiFirebase className="h-8 w-8 text-[#FFCA28]" /> },
-      ],
-    },
-    {
-      title: "📚 Languages I'm Currently Learning",
-      skills: [
-        { name: "jQuery", icon: <SiJquery className="h-8 w-8 text-[#0769AD]" /> },
-        { name: "Next.js", icon: <SiNextdotjs className="h-8 w-8" /> },
+        { name: "Next.js-(Learning)", icon: <SiNextdotjs className="h-8 w-8" /> },
         { name: "Node.js", icon: <SiNodedotjs className="h-8 w-8 text-[#339933]" /> },
         { name: "Express.js", icon: <SiExpress className="h-8 w-8" /> },
         { name: "MongoDB", icon: <SiMongodb className="h-8 w-8 text-[#47A248]" /> },
-        { name: "React Native", icon: <TbBrandReactNative className="h-8 w-8 text-[#61DAFB]" /> },
+        { name: "React Native-(Learning)", icon: <TbBrandReactNative className="h-8 w-8 text-[#61DAFB]" /> },
       ],
     },
+   
     {
       title: "Tools & Platforms",
       skills: [
@@ -62,6 +64,14 @@ export default function SkillsSection() {
         { name: "Vercel", icon: <SiVercel className="h-8 w-8" /> },
         { name: "npm", icon: <SiNpm className="h-8 w-8 text-[#CB3837]" /> },
         { name: "Vite", icon: <SiVite className="h-8 w-8 text-[#646CFF]" /> },
+        { name: "Postman", icon: <SiPostman className="h-8 w-8 text-[#FF6B35]" /> },
+        { name: "Framer", icon: <SiFramer className="h-8 w-8 text-[#646CFF]" /> },
+        { name: "Redux", icon: <SiRedux className="h-8 w-8 text-[#764ABC]" /> },
+        { name: "Shadcn UI", icon: <SiShadcnui className="h-8 w-8 text-[#646CFF]" /> },
+        { name: "Ant Design", icon: <SiAntdesign className="h-8 w-8 text-[#646CFF]" /> },
+        { name: "Clerk", icon: <SiClerk className="h-8 w-8 text-[#646CFF]" /> },
+        { name: "Material UI", icon: <SiMui className="h-8 w-8 text-[#646CFF]" /> },
+
       ],
     },
   ]

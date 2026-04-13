@@ -130,8 +130,7 @@ export default function HeroSection() {
             transition={{ duration: 0.5, delay: 1.5 }}
           >
             <p className="text-base md:text-lg text-muted-foreground mb-8 max-w-2xl mx-auto px-4">
-              I build modern, responsive web applications with HTML, CSS, JavaScript, React, and more. Let's create something
-              amazing together.
+              I build modern, scalable, and responsive full-stack web applications using the MERN stack (MongoDB, Express.js, React, Node.js), along with HTML, CSS, and JavaScript. From dynamic frontends to robust backend APIs and databases, I handle complete web solutions. Let’s build something powerful together. 🚀
             </p>
           </motion.div>
 

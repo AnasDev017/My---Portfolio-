@@ -92,7 +92,7 @@ export default function Navbar() {
   const socialLinks = [
     {
       name: "GitHub",
-      path: "https://github.com/AnasProgrammer17",
+      path: "https://github.com/AnasDev017",
       icon: <Github className="h-5 w-5" />,
     },
     {
@@ -102,7 +102,7 @@ export default function Navbar() {
     },
     {
       name: "Instagram",
-      path: "https://www.instagram.com/elite_x_anas/",
+      path: "https://www.instagram.com/shadowed_anas/",
       icon: <Instagram className="h-5 w-5" />,
     },
     {

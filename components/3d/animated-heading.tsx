@@ -64,7 +64,7 @@ export default function AnimatedHeading() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.8 }}
         >
-          Full-Stack Developer
+          Mern-Stack Developer
         </motion.h2>
 
         {/* Floating particles around text */}
